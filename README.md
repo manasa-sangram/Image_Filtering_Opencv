@@ -1,3 +1,5 @@
+# Image Filtering OpenCV
+
 This Jupyter Notebook file demonstrates the fundamental image filtering techniques in Computer Vision using OpenCV.
 The program captures live video from your camera using cv2.VideoCapture() and allows you to apply a variety of real-time filters and feature detection methods, including:
 
